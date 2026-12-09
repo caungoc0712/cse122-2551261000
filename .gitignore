@@ -1,0 +1,13 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Thư viện phụ thuộc
+node_modules/
+
+# Tệp biên dịch
+*.exe
+*.o
+
+# Trình soạn thảo
+.vscode/
