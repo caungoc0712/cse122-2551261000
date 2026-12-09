@@ -1,24 +1,37 @@
+:root {
+  --mau-xanh: #1565C0;
+  --mau-do: #C62828;
+  --mau-chu: #111111;
+  --mau-nen: #FFFFFF;
+  --bo-goc: 8px;
+  --le-doc: clamp(16px, 4vw, 32px);
+  --le-ngang: clamp(16px, 4vw, 24px);
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
+  display: grid;
+  grid-template-columns: 100%;
+  justify-items: center;
   margin: 0;
-  padding: 32px 24px;
-  background: #ffffff;
-  color: #111111;
+  padding: var(--le-doc) var(--le-ngang);
+  background: var(--mau-nen);
+  color: var(--mau-chu);
   font-family: "Times New Roman", Times, serif;
   font-size: 17px;
 }
 
 .bai-viet {
+  width: 100%;
   max-width: 1200px;
-  margin: 0 auto;
 }
 
 .bai-viet h1 {
   margin: 0 0 8px;
-  color: #1565C0;
+  color: var(--mau-xanh);
   font-size: 26px;
   text-align: center;
   text-transform: uppercase;
@@ -33,10 +46,17 @@ body {
 .anhbanner {
   display: block;
   width: 100%;
+  height: auto;
   max-height: 280px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--bo-goc);
   margin: 16px 0;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.anhbanner:hover {
+  transform: scale(1.02);
+  box-shadow: 0 10px 24px rgba(21, 101, 192, 0.25);
 }
 
 .bai-viet p {
@@ -47,7 +67,7 @@ body {
 
 .bai-viet p::first-letter {
   float: left;
-  color: #C62828;
+  color: var(--mau-do);
   font-size: 3rem;
   font-weight: 700;
   line-height: 0.85;
@@ -57,9 +77,28 @@ body {
 .thanh-tieu-de {
   margin: 20px 0;
   padding: 12px 16px;
-  background: #1565C0;
-  color: #ffffff;
+  background: var(--mau-xanh);
+  color: #FFFFFF;
   font-size: 20px;
   font-weight: 400;
   text-align: right;
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  .bai-viet h1 {
+    font-size: 22px;
+  }
+
+  .anhbanner {
+    max-height: 200px;
+  }
+
+  .thanh-tieu-de {
+    padding: 10px 12px;
+    font-size: 17px;
+  }
 }
