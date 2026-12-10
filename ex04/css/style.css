@@ -102,3 +102,18 @@ body {
     font-size: 17px;
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --mau-nen: #121212;
+    --mau-chu: #EAEAEA;
+  }
+
+  .bai-viet h1 {
+    color: #64B5F6;
+  }
+
+  .bai-viet p::first-letter {
+    color: #EF5350;
+  }
+}
