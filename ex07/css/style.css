@@ -1,0 +1,160 @@
+:root {
+  --do-dam: #C8102E;
+  --do-chu: #C8102E;
+  --hong: #FBE3E8;
+  --chu: #231F20;
+  --nen-ngoai: #FFFFFF;
+  --nen-the: #FFFFFF;
+  --vach: #D9D9D9;
+  --bong: rgba(0, 0, 0, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  background: var(--nen-ngoai);
+  color: var(--chu);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background: var(--nen-the);
+  box-shadow: 0 12px 30px var(--bong);
+}
+
+header {
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  padding: 14px;
+  background: var(--do-dam);
+  color: #FFFFFF;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.dai-phu {
+  margin: 0;
+  padding: 7px;
+  background: var(--hong);
+  color: var(--do-chu);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  column-gap: 22px;
+  row-gap: 46px;
+  padding: 24px 26px 30px;
+}
+
+.cot-phai {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.vach-doc {
+  grid-column: 2;
+  grid-row: 1;
+  background: var(--vach);
+}
+
+.cot-trai {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: var(--do-chu);
+  font-size: 16px;
+}
+
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 7px;
+  border: 2px solid var(--do-dam);
+  vertical-align: 1px;
+}
+
+ul {
+  margin: 0 0 18px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+.anh-sp {
+  float: right;
+  width: 175px;
+  height: auto;
+  margin: 0 0 10px 16px;
+}
+
+@media (max-width: 720px) {
+  .noi-dung {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+    padding: 20px 20px 26px;
+  }
+
+  .vach-doc {
+    display: none;
+  }
+
+  .cot-phai,
+  .cot-trai {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .cot-trai {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--vach);
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  h1 {
+    font-size: 19px;
+  }
+
+  .dai-phu {
+    font-size: 15px;
+  }
+
+  .anh-sp {
+    float: none;
+    display: block;
+    width: 160px;
+    margin: 0 auto 12px;
+  }
+}
