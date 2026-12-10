@@ -1,12 +1,24 @@
+:root {
+  --nen: #FAF3E0;
+  --cam: #E65100;
+  --trang: #FFFFFF;
+  --ke: #E0D6C2;
+  --dong-chan: #FFFFFF;
+  --dong-le: #FDF8EF;
+  --chu: #000000;
+  --nen-bang: #FFFFFF;
+  --bong: rgba(0, 0, 0, 0.08);
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  padding: 28px 24px;
-  background: #FAF3E0;
-  color: #000000;
+  padding: 28px clamp(16px, 4vw, 24px);
+  background: var(--nen);
+  color: var(--chu);
   font-family: "Times New Roman", Times, serif;
   font-size: 16px;
 }
@@ -18,9 +30,9 @@ body {
 
 .trang h1 {
   margin: 0 0 22px;
-  color: #E65100;
+  color: var(--cam);
   font-size: 26px;
-  text-align: left;
+  text-align: center;
 }
 
 .bocuc {
@@ -40,15 +52,15 @@ body {
 
 table {
   width: 100%;
-  background: #FFFFFF;
+  background: var(--nen-bang);
   border-collapse: collapse;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 8px 20px var(--bong);
 }
 
 thead th {
   padding: 9px 12px;
-  background: #E65100;
-  color: #FFFFFF;
+  background: var(--cam);
+  color: var(--trang);
   font-weight: 700;
   text-align: left;
 }
@@ -60,15 +72,15 @@ thead th {
 
 tbody td {
   padding: 9px 12px;
-  border-bottom: 1px solid #E0D6C2;
+  border-bottom: 1px solid var(--ke);
 }
 
 tbody tr:nth-child(odd) {
-  background: #FFFFFF;
+  background: var(--dong-chan);
 }
 
 tbody tr:nth-child(even) {
-  background: #FDF8EF;
+  background: var(--dong-le);
 }
 
 @media (max-width: 560px) {
@@ -79,5 +91,25 @@ tbody tr:nth-child(even) {
 
   .anhmon {
     max-width: 180px;
+  }
+
+  .trang h1 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --nen: #121212;
+    --chu: #EEEEEE;
+    --nen-bang: #1E1E1E;
+    --dong-chan: #1E1E1E;
+    --dong-le: #262019;
+    --ke: #3D372C;
+    --bong: rgba(0, 0, 0, 0.5);
+  }
+
+  .trang h1 {
+    color: #FFB74D;
   }
 }
