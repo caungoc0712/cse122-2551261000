@@ -10,7 +10,6 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex04](ex04/) | Đà Nẵng – thành phố đáng sống | Banner ảnh lớn, thanh tiêu đề phụ, drop cap, hover zoom ảnh |
 | [ex05](ex05/) | Công ty Hoa tươi Nhân Ái | Danh sách vuông/tròn, nhãn mục nền hồng, bố cục 2 cột |
 | [ex06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu ngữ nghĩa (`thead`/`tbody`), hàng kẻ sọc |
-| [ex07](ex07/) | Khuyến mãi dầu gội Double Rich | Banner kép `<header>` + `.dai-phu`, CSS Grid `1fr 1px 1fr`, ảnh float góc phải |
 
 ## Cấu trúc thư mục
 
@@ -39,10 +38,6 @@ cse122-2551261000/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/Bat.gif
-├── ex07/
-│   ├── index.html
-│   ├── css/style.css
-│   └── images/DoubleRich.jpg
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -62,7 +57,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex07/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex06/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -78,10 +73,6 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 | ex05 | ex06 |
 | --- | --- |
 | ![Bài 05 – Hoa tươi Nhân Ái](docs/screenshots/ex05.png) | ![Bài 06 – Món ngon Hà Nội](docs/screenshots/ex06.png) |
-
-**ex07 – Trang chương trình khuyến mãi dầu gội Double Rich**
-
-![Bài 07 – Double Rich](docs/screenshots/ex07.png)
 
 ## Tác giả
 
