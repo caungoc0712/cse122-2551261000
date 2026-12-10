@@ -1,56 +1,81 @@
 # CSE122 – Bài tập HTML5 & CSS
 
-## Mô tả
+Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `index.html`, `css/style.css` và `images/`.
 
-Kho bài tập môn CSE122 (Lập trình web). Mỗi bài là một thư mục `exNN/` gồm:
-
-- `index.html` – trang chính của bài
-- `css/style.css` – toàn bộ CSS của bài
-- `images/` – hình ảnh dùng trong bài
-
-Hiện có:
-
-- `ex04/` – Trang giới thiệu thành phố Đà Nẵng (tiêu đề 2 dòng, ảnh banner, thanh tiêu đề phụ, drop cap).
+| Bài | Nội dung | Kỹ thuật chính |
+| --- | --- | --- |
+| [ex01](ex01/) | Bài thơ "Bốn mùa" trong khung | Flexbox căn giữa trang, `<hr>` chia khổ thơ, biến CSS |
+| [ex02](ex02/) | Giới thiệu tour "Bất đảo Trường Thành" | Gradient nền, ảnh viền trắng, bố cục 2 cột |
+| [ex03](ex03/) | Vịnh Hạ Long – kỳ quan thiên nhiên | Drop cap, khối trích dẫn, ảnh bo góc, nền gradient biển |
+| [ex04](ex04/) | Đà Nẵng – thành phố đáng sống | Banner ảnh lớn, thanh tiêu đề phụ, drop cap, hover zoom ảnh |
+| [ex05](ex05/) | Công ty Hoa tươi Nhân Ái | Danh sách vuông/tròn, nhãn mục nền hồng, bố cục 2 cột |
+| [ex06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu ngữ nghĩa (`thead`/`tbody`), hàng kẻ sọc |
 
 ## Cấu trúc thư mục
 
 ```
-cse122-<mã sinh viên>/
+cse122-2551261000/
+├── ex01/
+│   ├── index.html
+│   └── css/style.css
+├── ex02/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/greatwall.jpg
+├── ex03/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/vinh-ha-long.jpg
 ├── ex04/
 │   ├── index.html
-│   ├── css/
-│   │   └── style.css
-│   └── images/
-│       └── da-nang.jpg
-├── demo-ex04.png
+│   ├── css/style.css
+│   └── images/da-nang.jpg
+├── ex05/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/Rose.gif
+├── ex06/
+│   ├── index.html
+│   ├── css/style.css
+│   └── images/Bat.gif
+├── docs/screenshots/     # ảnh chụp giao diện từng bài
+├── package.json
 ├── README.md
 └── .gitignore
 ```
 
 ## Cài đặt
 
-Không cần cài thêm thư viện. Chỉ cần trình duyệt hiện đại (Chrome, Edge, Firefox).
-
-Nếu muốn chỉnh sửa, khuyến nghị dùng [VS Code](https://code.visualstudio.com/) kèm extension **Live Server**.
+Không cần cài thêm thư viện, chỉ cần trình duyệt hiện đại (Chrome, Edge, Firefox).
+Khuyến nghị dùng [VS Code](https://code.visualstudio.com/) kèm extension **Live Server** khi chỉnh sửa.
 
 ## Sử dụng
 
-Cách 1: mở trực tiếp `ex04/index.html` bằng trình duyệt.
-
-Cách 2 (khuyến nghị): chạy server tĩnh tại thư mục gốc của repo:
+Chạy server tĩnh tại thư mục gốc của repo:
 
 ```bash
 python -m http.server 8000
 ```
 
-Sau đó mở: http://localhost:8000/ex04/
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex06/`.
+Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
 
-![Giao diện bài 04 – Trang giới thiệu Đà Nẵng](demo-ex04.png)
+| ex01 | ex02 |
+| --- | --- |
+| ![Bài 01 – Bốn mùa](docs/screenshots/ex01.png) | ![Bài 02 – Bất đảo Trường Thành](docs/screenshots/ex02.png) |
+
+| ex03 | ex04 |
+| --- | --- |
+| ![Bài 03 – Vịnh Hạ Long](docs/screenshots/ex03.png) | ![Bài 04 – Đà Nẵng](docs/screenshots/ex04.png) |
+
+| ex05 | ex06 |
+| --- | --- |
+| ![Bài 05 – Hoa tươi Nhân Ái](docs/screenshots/ex05.png) | ![Bài 06 – Món ngon Hà Nội](docs/screenshots/ex06.png) |
 
 ## Tác giả
 
-- PHAM HAI DANG
-- Email: 2551261000@e.tlu.edu.vn
+- **PHẠM HẢI ĐĂNG** – MSSV 2551261000
+- Email: [2551261000@e.tlu.edu.vn](mailto:2551261000@e.tlu.edu.vn)
 - GitHub: [caungoc0712](https://github.com/caungoc0712)

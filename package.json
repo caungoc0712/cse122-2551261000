@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551261000",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập HTML5 & CSS môn CSE122 – PHẠM HẢI ĐĂNG (2551261000)",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "author": "PHẠM HẢI ĐĂNG <2551261000@e.tlu.edu.vn>"
+}
