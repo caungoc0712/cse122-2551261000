@@ -1,12 +1,20 @@
+:root {
+  --hong-dam: #C2185B;
+  --hong-nhat: #FFC0CB;
+  --xanh-link: #0000EE;
+  --chu: #000000;
+  --nen: #FFFFFF;
+}
+
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  padding: 28px 24px;
-  background: #ffffff;
-  color: #000000;
+  padding: 28px clamp(16px, 4vw, 24px);
+  background: var(--nen);
+  color: var(--chu);
   font-family: "Times New Roman", Times, serif;
   font-size: 16px;
 }
@@ -18,7 +26,7 @@ body {
 
 .trang h1 {
   margin: 0 0 22px;
-  color: #C2185B;
+  color: var(--hong-dam);
   font-size: 26px;
   text-align: center;
 }
@@ -38,7 +46,8 @@ body {
   display: inline-block;
   margin: 0 0 6px;
   padding: 4px 10px;
-  background: #FFC0CB;
+  background: var(--hong-nhat);
+  color: #000000;
   font-size: 16px;
   font-weight: 700;
 }
@@ -59,7 +68,7 @@ body {
 
 .banquyen {
   margin: 8px 0 0;
-  color: #0000EE;
+  color: var(--xanh-link);
   text-decoration: underline;
   text-align: center;
 }
@@ -72,5 +81,18 @@ body {
 
   .anhhoa {
     max-width: 180px;
+  }
+
+  .trang h1 {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hong-dam: #F06292;
+    --xanh-link: #82B1FF;
+    --chu: #EEEEEE;
+    --nen: #121212;
   }
 }
