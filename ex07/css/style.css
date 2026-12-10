@@ -134,9 +134,14 @@ li {
     grid-row: auto;
   }
 
+  .cot-phai {
+    padding-left: 0;
+  }
+
   .cot-trai {
     margin-top: 20px;
     padding-top: 18px;
+    padding-right: 0;
     border-top: 1px solid var(--vach);
   }
 
