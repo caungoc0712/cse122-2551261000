@@ -1,0 +1,152 @@
+:root {
+  --primary: #1668C1;
+  --page-bg: #EDF2FA;
+  --sidebar-bg: #F6FAFF;
+  --card-bg: #FFFFFF;
+  --text: #333333;
+  --separator: #E4EDF8;
+  --border: #E4EBF5;
+  --menu-muted: #949496;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px 40px;
+  background: var(--page-bg);
+  color: var(--text);
+  font: 14px/1.5 Arial, Helvetica, sans-serif;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border-radius: 6px;
+  box-shadow: 0 6px 22px rgba(27, 58, 105, 0.12);
+  overflow: hidden;
+}
+
+.site-header {
+  padding: 12px 20px;
+  border-bottom: 2px solid var(--primary);
+  background: var(--card-bg);
+}
+
+.site-title {
+  margin: 0;
+  font-size: 25px;
+  line-height: 1.2;
+  color: var(--primary);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+}
+
+.sidebar {
+  padding: 14px 16px 24px;
+  background: var(--sidebar-bg);
+  border-right: 1px solid var(--border);
+}
+
+.menu-label {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--menu-muted);
+}
+
+.menu {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  font-size: 15px;
+  line-height: 27px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.menu a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.content {
+  min-width: 0;
+  padding: 24px 20px 26px 24px;
+}
+
+.section {
+  margin: 0 0 10px;
+}
+
+.section-title {
+  margin: 0;
+  padding: 0 15px;
+  background: var(--primary);
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 30px;
+}
+
+.post {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  column-gap: 14px;
+  align-items: start;
+  margin: 0;
+  padding: 14px 0 16px;
+  border-bottom: 1px dashed var(--separator);
+}
+
+.post-body {
+  min-width: 0;
+}
+
+.post-title {
+  margin: 0 0 3px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--primary);
+}
+
+.post-summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.post-image {
+  display: block;
+  width: 140px;
+  height: auto;
+  margin: 2px 0 0;
+}
+
+.anchor {
+  display: block;
+  height: 0;
+}
