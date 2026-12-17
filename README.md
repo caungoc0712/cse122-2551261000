@@ -15,7 +15,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex09](ex09/) | Hồ sơ cá nhân trực tuyến (CV Online) | CSS Grid `280px 1fr`, avatar vẽ bằng CSS, thẻ kỹ năng dạng viên thuốc, responsive |
 | [ex10](ex10/) | Biểu mẫu liên hệ "Liên hệ với chúng tôi" | Thẻ form, lưới 2 cột cho ô nhập, ô đồng ý căn lưới 4 cột, responsive |
 | [ex11](ex11/) | Thư viện ảnh Việt Nam | Thẻ `figure`/`figcaption`, CSS Grid 3 cột, ảnh cao 170px `object-fit: cover`, responsive |
-| [ex12](ex12/) | In lịch tờ theo Ngày – Tháng – Năm | Form JavaScript, kiểm tra ngày hợp lệ, `Intl.DateTimeFormat` lấy thứ trong tuần, lời chào theo buổi |
+| [ex12](ex12/) | In lịch tờ theo Ngày – Tháng – Năm | Form JavaScript, kiểm tra ngày hợp lệ, `Intl.DateTimeFormat` lấy thứ trong tuần, lời chào theo buổi, chuyển chế độ Sáng/Tối |
 
 ## Cấu trúc thư mục
 
@@ -64,9 +64,12 @@ cse122-2551261000/
 │   └── images/           # 1-vinh-ha-long.jpg, 2-son-doong.jpg, ...
 ├── ex12/
 │   ├── index.html
+│   ├── package.json
+│   ├── .gitignore
+│   ├── README.md
 │   ├── css/style.css
 │   ├── js/script.js
-│   └── images/Nen.gif
+│   └── images/           # Nen.gif, screenshot.png
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
