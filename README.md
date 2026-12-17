@@ -17,6 +17,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex11](ex11/) | Thư viện ảnh Việt Nam | Thẻ `figure`/`figcaption`, CSS Grid 3 cột, ảnh cao 170px `object-fit: cover`, responsive |
 | [ex12](ex12/) | In lịch tờ theo Ngày – Tháng – Năm | Form JavaScript, kiểm tra ngày hợp lệ, `Intl.DateTimeFormat` lấy thứ trong tuần, lời chào theo buổi, chuyển chế độ Sáng/Tối |
 | [ex13](ex13/) | Đồng hồ số điện tử thời gian thực | Ảnh GIF chữ số LED 7 thanh, `setInterval` cập nhật mỗi giây, lời chào theo buổi, responsive |
+| [ex14](ex14/) | 6 kỳ quan thiên nhiên Việt Nam | Dữ liệu tách riêng `js/data.js`, dựng thẻ bằng `DocumentFragment`, CSS Grid 3 cột, ảnh `object-fit: cover`, responsive |
 
 ## Cấu trúc thư mục
 
@@ -78,6 +79,14 @@ cse122-2551261000/
 │   ├── css/style.css
 │   ├── js/script.js
 │   └── images/           # 00.gif … 09.gif, haicham.gif
+├── ex14/
+│   ├── index.html
+│   ├── package.json
+│   ├── .gitignore
+│   ├── README.md
+│   ├── css/style.css
+│   ├── js/               # data.js, script.js
+│   └── images/           # 1-vinh-ha-long.jpg, 2-son-doong.jpg, ...
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -97,7 +106,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex13/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex14/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -141,6 +150,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex13 – Đồng hồ số điện tử**
 
 ![Bài 13 – Đồng hồ số](docs/screenshots/ex13.png)
+
+**ex14 – 6 kỳ quan thiên nhiên Việt Nam**
+
+![Bài 14 – 6 kỳ quan thiên nhiên Việt Nam](docs/screenshots/ex14.png)
 
 ## Tác giả
 
