@@ -20,6 +20,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex14](ex14/) | 6 kỳ quan thiên nhiên Việt Nam | Dữ liệu tách riêng `js/data.js`, dựng thẻ bằng `DocumentFragment`, CSS Grid 3 cột, ảnh `object-fit: cover`, responsive |
 | [ex15](ex15/) | Máy tính bỏ túi đơn giản | Bàn phím lưới 4 cột, module `calculator.js` phân tích biểu thức không dùng `eval()`, hỗ trợ bàn phím vật lý |
 | [ex16](ex16/) | Danh sách việc cần làm (To-do List) | Thêm, đánh dấu hoàn thành, xoá công việc bằng JavaScript, `DocumentFragment`, đếm việc chưa xong theo thời gian thực, responsive |
+| [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript | Kiểm tra họ tên, email (`RegEx`), mật khẩu, xác nhận mật khẩu theo thời gian thực, báo lỗi/hợp lệ kèm `aria-invalid` |
 
 ## Cấu trúc thư mục
 
@@ -103,6 +104,13 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── js/script.js
+├── ex17/
+│   ├── index.html
+│   ├── package.json
+│   ├── .gitignore
+│   ├── README.md
+│   ├── css/style.css
+│   └── js/script.js
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -122,7 +130,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex16/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex17/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -178,6 +186,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex16 – Danh sách việc cần làm (To-do List)**
 
 ![Bài 16 – Danh sách việc cần làm](docs/screenshots/ex16.png)
+
+**ex17 – Kiểm tra dữ liệu biểu mẫu**
+
+![Bài 17 – Kiểm tra dữ liệu biểu mẫu](docs/screenshots/ex17.png)
 
 ## Tác giả
 
