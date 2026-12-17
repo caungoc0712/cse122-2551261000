@@ -19,6 +19,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex13](ex13/) | Đồng hồ số điện tử thời gian thực | Ảnh GIF chữ số LED 7 thanh, `setInterval` cập nhật mỗi giây, lời chào theo buổi, responsive |
 | [ex14](ex14/) | 6 kỳ quan thiên nhiên Việt Nam | Dữ liệu tách riêng `js/data.js`, dựng thẻ bằng `DocumentFragment`, CSS Grid 3 cột, ảnh `object-fit: cover`, responsive |
 | [ex15](ex15/) | Máy tính bỏ túi đơn giản | Bàn phím lưới 4 cột, module `calculator.js` phân tích biểu thức không dùng `eval()`, hỗ trợ bàn phím vật lý |
+| [ex16](ex16/) | Danh sách việc cần làm (To-do List) | Thêm, đánh dấu hoàn thành, xoá công việc bằng JavaScript, `DocumentFragment`, đếm việc chưa xong theo thời gian thực, responsive |
 
 ## Cấu trúc thư mục
 
@@ -95,6 +96,13 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── js/               # calculator.js, script.js
+├── ex16/
+│   ├── index.html
+│   ├── package.json
+│   ├── .gitignore
+│   ├── README.md
+│   ├── css/style.css
+│   └── js/script.js
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -114,7 +122,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex15/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex16/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -166,6 +174,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex15 – Máy tính bỏ túi đơn giản**
 
 ![Bài 15 – Máy tính bỏ túi](docs/screenshots/ex15.png)
+
+**ex16 – Danh sách việc cần làm (To-do List)**
+
+![Bài 16 – Danh sách việc cần làm](docs/screenshots/ex16.png)
 
 ## Tác giả
 
