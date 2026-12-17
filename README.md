@@ -12,6 +12,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex06](ex06/) | Các món ngon Hà Nội | Bảng dữ liệu ngữ nghĩa (`thead`/`tbody`), hàng kẻ sọc |
 | [ex07](ex07/) | Khuyến mãi dầu gội Double Rich | Banner kép `<header>` + `.dai-phu`, CSS Grid `1fr 1px 1fr`, ảnh float góc phải |
 | [ex08](ex08/) | Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu? ..." | CSS Grid `210px 1fr`, menu liên kết neo, `scroll-behavior: smooth`, ảnh bài viết 140px |
+| [ex09](ex09/) | Hồ sơ cá nhân trực tuyến (CV Online) | CSS Grid `280px 1fr`, avatar vẽ bằng CSS, thẻ kỹ năng dạng viên thuốc, responsive |
 
 ## Cấu trúc thư mục
 
@@ -48,6 +49,9 @@ cse122-2551261000/
 │   ├── index.html
 │   ├── css/style.css
 │   └── images/           # traucau.jpg, comtrua.jpg, ...
+├── ex09/
+│   ├── index.html
+│   └── css/style.css
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -67,7 +71,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex08/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex09/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -91,6 +95,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex08 – Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu? ..."**
 
 ![Bài 08 – Cổng thông tin chuyên mục](docs/screenshots/ex08.png)
+
+**ex09 – Hồ sơ cá nhân trực tuyến (CV Online)**
+
+![Bài 09 – Hồ sơ cá nhân trực tuyến](docs/screenshots/ex09.png)
 
 ## Tác giả
 
