@@ -102,3 +102,76 @@ body {
   background-color: rgba(255, 255, 255, 0.2);
   font-weight: 700;
 }
+
+.portal-main {
+  grid-area: main;
+  padding: 8px 12px;
+}
+
+.portal-main h2 {
+  color: var(--red-primary);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.topic-bar {
+  background-color: var(--topic-bg);
+  color: var(--topic-text);
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 999px;
+  margin-bottom: 18px;
+  display: inline-block;
+}
+
+.exercise-box {
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--sample-bg);
+  padding: 18px 20px;
+}
+
+.exercise-prompt {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+}
+
+.exercise-sample {
+  text-align: center;
+  padding: 18px 12px;
+  border: 1px dashed var(--border-color);
+  border-radius: 6px;
+  background-color: var(--bg-surface);
+}
+
+.sample-heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--red-primary);
+  margin-bottom: 6px;
+}
+
+.sample-sub {
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.portal-ads {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.portal-ads img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
