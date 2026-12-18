@@ -1,0 +1,37 @@
+:root {
+  --bg-page: #f9fafb;
+  --bg-card: #ffffff;
+  --bg-box: #fffdf9;
+  --text-main: #1f2937;
+  --title-gold: #C9A227;
+  --border-orange: #E07B00;
+  --highlight-color: #d9381e;
+  --title-shadow-light: rgba(255, 255, 255, 0.85);
+  --title-shadow-dark: rgba(0, 0, 0, 0.28);
+  --image-shadow: rgba(0, 0, 0, 0.18);
+  --card-border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.65;
+  padding: 32px 16px;
+}
+
+.page-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  background-color: var(--bg-card);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  padding: 28px 30px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+}
