@@ -22,6 +22,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex16](ex16/) | Danh sách việc cần làm (To-do List) | Thêm, đánh dấu hoàn thành, xoá công việc bằng JavaScript, `DocumentFragment`, đếm việc chưa xong theo thời gian thực, responsive |
 | [ex17](ex17/) | Kiểm tra dữ liệu biểu mẫu bằng JavaScript | Kiểm tra họ tên, email (`RegEx`), mật khẩu, xác nhận mật khẩu theo thời gian thực, báo lỗi/hợp lệ kèm `aria-invalid` |
 | [ex18](ex18/) | Bài viết "Bông điên điển" & danh sách món ăn 2 cột | Bố cục 2 cột `2fr 1fr`, chữ cái đầu rơi (`::first-letter`) cho đoạn đầu, hộp `<aside>` chia danh sách 2 cột bằng `columns: 2`, responsive |
+| [ex19](ex19/) | Mũi Né – Huyền bí và quyến rũ | Bố cục 2 cột `300px 1fr`, tiêu đề vàng đồng `#C9A227` có bóng đổ kép, khung nội dung viền nét đứt `#E07B00`, tô nổi bật từ khóa địa danh, responsive |
 
 ## Cấu trúc thư mục
 
@@ -117,6 +118,11 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/           # Diendien.jpg
+├── ex19/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/           # muine.jpg
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -136,7 +142,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex18/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex19/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -200,6 +206,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex18 – Bông điên điển – Món ngon mùa nước nổi**
 
 ![Bài 18 – Bông điên điển](docs/screenshots/ex18.png)
+
+**ex19 – Mũi Né – Huyền bí và quyến rũ**
+
+![Bài 19 – Mũi Né – Huyền bí và quyến rũ](docs/screenshots/ex19.png)
 
 ## Tác giả
 
