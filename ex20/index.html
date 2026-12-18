@@ -53,5 +53,22 @@
       <button type="button" class="effect-btn" data-effect="alpha">Alpha</button>
     </section>
   </main>
+
+  <script>
+    const nutHieuUng = document.querySelectorAll(".effect-btn");
+    const anhEl = document.getElementById("anh-hieu-ung");
+    const nhanHieuUng = document.getElementById("effect-label");
+
+    nutHieuUng.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        nutHieuUng.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const tenHieuUng = btn.dataset.effect;
+        anhEl.className = `effect-${tenHieuUng}`;
+        nhanHieuUng.textContent = `Hiệu ứng đang bật: ${btn.textContent}`;
+      });
+    });
+  </script>
 </body>
 </html>
