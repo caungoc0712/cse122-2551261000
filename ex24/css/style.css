@@ -80,3 +80,90 @@ body {
 .plan.hot:hover {
   transform: translateY(-14px);
 }
+
+.badge {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.badge-hot {
+  background-color: var(--badge-hot-bg);
+  color: var(--indigo);
+}
+
+.plan h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 18px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.plan.hot .price {
+  color: var(--indigo);
+}
+
+.features {
+  list-style: none;
+  flex: 1;
+  margin-bottom: 22px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-card);
+}
+
+.features li {
+  font-size: 14px;
+  padding: 6px 0;
+  color: var(--text-main);
+}
+
+.features li::before {
+  content: "✓ ";
+  color: var(--indigo);
+  font-weight: 700;
+}
+
+.cta-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: 14.5px;
+  font-weight: 700;
+  padding: 11px 16px;
+  border-radius: 10px;
+  transition: filter 0.2s ease, transform 0.1s ease;
+}
+
+.cta-btn:hover {
+  filter: brightness(0.95);
+}
+
+.cta-btn.cta-hot {
+  background-color: var(--indigo);
+  color: #ffffff;
+}
+
+.cta-btn.cta-hot:hover {
+  filter: brightness(1.08);
+}
