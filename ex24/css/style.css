@@ -167,3 +167,40 @@ body {
 .cta-btn.cta-hot:hover {
   filter: brightness(1.08);
 }
+
+@media (max-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+
+  .pricing-header h1 {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --bg-card: #1e293b;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-card: #334155;
+    --indigo: #818cf8;
+    --indigo-shadow: rgba(129, 140, 248, 0.25);
+    --badge-bg: #334155;
+    --badge-text: #cbd5e1;
+    --badge-hot-bg: #312e81;
+    --btn-bg: #334155;
+    --btn-text: #f8fafc;
+  }
+
+  .cta-btn.cta-hot {
+    background-color: #4f46e5;
+  }
+}
