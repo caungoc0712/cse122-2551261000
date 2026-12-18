@@ -51,3 +51,36 @@ body {
   border-radius: 8px;
   box-shadow: 0 8px 20px var(--image-shadow);
 }
+
+.destination-content h1 {
+  color: var(--title-gold);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 14px;
+  text-shadow:
+    1px 1px 0 var(--title-shadow-light),
+    2px 3px 4px var(--title-shadow-dark);
+}
+
+.content-box {
+  border: 2px dashed var(--border-orange);
+  border-radius: 8px;
+  background-color: var(--bg-box);
+  padding: 16px 20px;
+}
+
+.content-box p {
+  font-size: 16px;
+  text-align: justify;
+  margin-bottom: 12px;
+}
+
+.content-box p:last-child {
+  margin-bottom: 0;
+}
+
+.place-highlight {
+  color: var(--highlight-color);
+  font-weight: 700;
+}
