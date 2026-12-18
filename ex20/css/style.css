@@ -130,3 +130,85 @@ body {
   background-color: var(--btn-active);
   box-shadow: 0 4px 12px rgba(13, 110, 253, 0.35);
 }
+
+.effect-gray {
+  filter: grayscale(1);
+}
+
+.effect-xray {
+  filter: grayscale(1) invert(1) contrast(1.25);
+}
+
+.effect-invert {
+  filter: invert(1);
+}
+
+.effect-fliph {
+  transform: scaleX(-1);
+}
+
+.effect-flipv {
+  transform: scaleY(-1);
+}
+
+.effect-glow {
+  filter: drop-shadow(0 0 18px rgba(250, 204, 21, 0.9)) brightness(1.12);
+}
+
+.effect-shadow {
+  filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.75));
+}
+
+.effect-bold-shadow {
+  filter: drop-shadow(12px 12px 3px rgba(244, 63, 94, 0.7));
+}
+
+.effect-dropshadow {
+  filter: drop-shadow(8px 10px 14px rgba(56, 189, 248, 0.65));
+}
+
+.effect-blur {
+  filter: blur(4px);
+}
+
+.effect-wave {
+  filter: url("#song");
+}
+
+.effect-mask {
+  -webkit-mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 92%);
+  mask-image: radial-gradient(circle, rgba(0, 0, 0, 1) 45%, rgba(0, 0, 0, 0) 92%);
+}
+
+.effect-alpha {
+  opacity: 0.4;
+}
+
+@media (max-width: 600px) {
+  .lab-header h1 {
+    font-size: 20px;
+  }
+
+  .khung-anh {
+    padding: 24px 16px 20px;
+  }
+
+  .gold-title {
+    font-size: 28px;
+  }
+
+  .effect-btn {
+    padding: 8px 11px;
+    font-size: 12.5px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --text-page: #f1f5f9;
+    --text-muted: #94a3b8;
+    --btn-bg: #1e293b;
+    --btn-hover: #334155;
+  }
+}
