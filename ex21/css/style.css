@@ -1,0 +1,43 @@
+:root {
+  --bg-page: #f3f4f6;
+  --bg-surface: #ffffff;
+  --text-main: #1f2937;
+  --text-muted: #4b5563;
+  --red-primary: #C62828;
+  --red-dark: #8E0000;
+  --banner-text: #ffffff;
+  --topic-bg: #fef08a;
+  --topic-text: #854d0e;
+  --border-color: #e5e7eb;
+  --sample-bg: #f9fafb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  padding: 20px 14px;
+}
+
+.portal-grid {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 200px 1fr 200px;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  gap: 14px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
