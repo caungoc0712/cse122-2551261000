@@ -76,3 +76,39 @@ h1 span {
   float: left;
   margin: 4px 10px 0 0;
 }
+
+.article-media img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+aside.southern-flavors {
+  border: 2px solid var(--accent-green);
+  background-color: var(--aside-bg);
+  border-radius: 8px;
+  padding: 18px 22px;
+}
+
+aside.southern-flavors h2 {
+  color: var(--accent-green);
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+aside.southern-flavors ul {
+  columns: 2;
+  column-gap: 32px;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+aside.southern-flavors li {
+  break-inside: avoid;
+}
