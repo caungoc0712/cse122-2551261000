@@ -49,3 +49,36 @@ body {
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
+
+.o-anh {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px var(--card-shadow);
+  cursor: pointer;
+}
+
+.o-anh img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.12);
+}
+
+.lop-phu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 28px 14px 12px;
+  background: linear-gradient(to bottom, var(--overlay-start), var(--overlay-end));
+  color: var(--overlay-text);
+  font-size: 15px;
+  font-weight: 700;
+  pointer-events: none;
+}
