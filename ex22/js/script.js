@@ -7,3 +7,8 @@ function capNhatTrangThai(dangToi) {
     ? "Đây là giao diện ở chế độ TỐI (đang bật)."
     : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 }
+
+nutCongGat.addEventListener("click", () => {
+  const dangToi = document.body.classList.toggle("toi");
+  capNhatTrangThai(dangToi);
+});
