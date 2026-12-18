@@ -26,6 +26,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex20](ex20/) | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | 13 hiệu ứng `filter`/`transform` (grayscale, invert, flip, drop-shadow, blur, wave…), SVG `<filter id="song">`, chữ ánh kim `background-clip: text` |
 | [ex21](ex21/) | Hệ thống bài tập Lập trình Web 4 vùng | CSS Grid `grid-template-areas` cho banner, menu 200px, nội dung và cột quảng cáo, `@media` gộp 1 cột |
 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối | Biến CSS trong `:root` và `body.toi`, nút gạt 64×32px bằng JavaScript, `transition` chuyển màu mượt |
+| [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột, ảnh `object-fit: cover` cao 180px, rê chuột phóng to `transform: scale(1.12)`, lớp phủ tên địa danh nền gradient bằng `position: absolute`, responsive |
 
 ## Cấu trúc thư mục
 
@@ -141,6 +142,11 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── js/script.js
+├── ex23/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/           # 1-vinh-ha-long.jpg … 6-phong-nha.jpg
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -160,7 +166,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex22/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex23/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -240,6 +246,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex22 – Chuyển đổi giao diện Sáng / Tối**
 
 ![Bài 22 – Chuyển đổi giao diện Sáng / Tối](docs/screenshots/ex22.png)
+
+**ex23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom**
+
+![Bài 23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](docs/screenshots/ex23.png)
 
 ## Tác giả
 
