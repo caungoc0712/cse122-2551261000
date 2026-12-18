@@ -82,3 +82,28 @@ body {
   font-weight: 700;
   pointer-events: none;
 }
+
+@media (max-width: 860px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .gallery-header h1 {
+    font-size: 22px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-page: #0f172a;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --card-shadow: rgba(0, 0, 0, 0.45);
+  }
+}
