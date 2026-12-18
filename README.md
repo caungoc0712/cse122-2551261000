@@ -27,6 +27,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex21](ex21/) | Hệ thống bài tập Lập trình Web 4 vùng | CSS Grid `grid-template-areas` cho banner, menu 200px, nội dung và cột quảng cáo, `@media` gộp 1 cột |
 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối | Biến CSS trong `:root` và `body.toi`, nút gạt 64×32px bằng JavaScript, `transition` chuyển màu mượt |
 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột, ảnh `object-fit: cover` cao 180px, rê chuột phóng to `transform: scale(1.12)`, lớp phủ tên địa danh nền gradient bằng `position: absolute`, responsive |
+| [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Lưới 3 cột `repeat(3, 1fr)`, thẻ Flexbox dọc với `.features { flex: 1 }` để nút thẳng hàng đáy, gói Pro nổi bật viền chàm `#4f46e5` + `translateY(-10px)`, responsive |
 
 ## Cấu trúc thư mục
 
@@ -147,6 +148,10 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/           # 1-vinh-ha-long.jpg … 6-phong-nha.jpg
+├── ex24/
+│   ├── index.html
+│   ├── README.md
+│   └── css/style.css
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -166,7 +171,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex23/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex24/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -250,6 +255,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom**
 
 ![Bài 23 – Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom](docs/screenshots/ex23.png)
+
+**ex24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)**
+
+![Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp](docs/screenshots/ex24.png)
 
 ## Tác giả
 
