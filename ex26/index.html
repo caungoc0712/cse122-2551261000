@@ -46,10 +46,49 @@
                         </select>
                     </div>
 
+                    <div class="col-12 form-group" role="radiogroup" aria-labelledby="knLabel">
+                        <span id="knLabel" class="form-label fw-semibold d-block mb-3">Kỹ năng yêu thích</span>
+                        <div class="d-flex flex-wrap gap-7">
+                            <div class="form-field">
+                                <input type="radio" class="radio" name="kn" id="knHtml" value="HTML5 / CSS3" checked>
+                                <label for="knHtml">HTML5 / CSS3</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="radio" class="radio" name="kn" id="knJs" value="JavaScript">
+                                <label for="knJs">JavaScript</label>
+                            </div>
+                            <div class="form-field">
+                                <input type="radio" class="radio" name="kn" id="knBs6" value="Bootstrap 6">
+                                <label for="knBs6">Bootstrap 6</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 form-field">
+                        <label for="mucTieu" class="form-label fw-semibold">Mục tiêu tham gia</label>
+                        <textarea id="mucTieu" class="form-control" rows="3"
+                            placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+                    </div>
+
+                    <div class="col-12 form-field">
+                        <input type="checkbox" class="check" id="camKet" checked required aria-required="true">
+                        <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+                    </div>
+
+                    <div class="col-12 text-end">
+                        <button type="reset" class="btn-solid theme-secondary me-3">Nhập lại</button>
+                        <button type="submit" class="btn-solid theme-success">Đăng ký ngay</button>
+                    </div>
                 </form>
+
+                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
             </div>
         </div>
     </main>
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>
