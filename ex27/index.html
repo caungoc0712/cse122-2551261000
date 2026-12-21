@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trang sản phẩm du lịch với Card, Dialog và Accordion xây dựng bằng Bootstrap 6.">
+    <title>Danh lam thắng cảnh</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-1 py-7">
+    <main class="container">
+        <header>
+            <h2 class="text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
+        </header>
+
+        <div class="row g-7">
+            <div class="sm:col-6 lg:col-4">
+                <article class="card h-100 shadow-sm">
+                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Vòm Hang Sơn Đoòng với luồng sáng tự nhiên tại Quảng Bình" width="216" height="148"
+                        decoding="async">
+                    <div class="card-body">
+                        <h5 class="card-title">Hang Sơn Đoòng</h5>
+                        <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+                        <button type="button" class="btn-solid theme-danger mt-auto w-100" data-bs-toggle="dialog"
+                            data-bs-target="#md" data-title="Hang Sơn Đoòng"
+                            data-info="Quảng Bình — Tour thám hiểm 4 ngày 3 đêm, khám phá sông ngầm và hố sụt kỳ vĩ. Giá tham khảo: 72.000.000đ/người (đã bao gồm hướng dẫn viên và thiết bị an toàn).">
+                            Chi tiết
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </main>
+</body>
+
+</html>
