@@ -28,6 +28,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex22](ex22/) | Chuyển đổi giao diện Sáng / Tối | Biến CSS trong `:root` và `body.toi`, nút gạt 64×32px bằng JavaScript, `transition` chuyển màu mượt |
 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột, ảnh `object-fit: cover` cao 180px, rê chuột phóng to `transform: scale(1.12)`, lớp phủ tên địa danh nền gradient bằng `position: absolute`, responsive |
 | [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Lưới 3 cột `repeat(3, 1fr)`, thẻ Flexbox dọc với `.features { flex: 1 }` để nút thẳng hàng đáy, gói Pro nổi bật viền chàm `#4f46e5` + `translateY(-10px)`, responsive |
+| [ex25](ex25/) | Trang du lịch CSE.TLU Travel với Navbar & Grid | Bootstrap 5.3: navbar `navbar-expand-lg navbar-dark bg-primary` có menu thu gọn, khối hero và lưới 12 cột `row g-4` + `col-md-4` cho 3 thẻ card điểm đến, ảnh `card-img-top` cao 180px `object-fit: cover` |
 
 ## Cấu trúc thư mục
 
@@ -152,6 +153,11 @@ cse122-2551261000/
 │   ├── index.html
 │   ├── README.md
 │   └── css/style.css
+├── ex25/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/           # 1-vinh-ha-long.jpg, 3-thac-ban-gioc.jpg, 4-fansipan.jpg
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -171,7 +177,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex24/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex25/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -259,6 +265,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex24 – Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)**
 
 ![Bài 24 – Bảng giá dịch vụ 3 gói chuyên nghiệp](docs/screenshots/ex24.png)
+
+**ex25 – Trang du lịch với Navbar & Grid**
+
+![Bài 25 – Trang du lịch CSE.TLU Travel](docs/screenshots/ex25.png)
 
 ## Tác giả
 
