@@ -29,6 +29,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex23](ex23/) | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Lưới 3 cột, ảnh `object-fit: cover` cao 180px, rê chuột phóng to `transform: scale(1.12)`, lớp phủ tên địa danh nền gradient bằng `position: absolute`, responsive |
 | [ex24](ex24/) | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Lưới 3 cột `repeat(3, 1fr)`, thẻ Flexbox dọc với `.features { flex: 1 }` để nút thẳng hàng đáy, gói Pro nổi bật viền chàm `#4f46e5` + `translateY(-10px)`, responsive |
 | [ex25](ex25/) | Trang du lịch CSE.TLU Travel với Navbar & Grid | Bootstrap 5.3: navbar `navbar-expand-lg navbar-dark bg-primary` có menu thu gọn, khối hero và lưới 12 cột `row g-4` + `col-md-4` cho 3 thẻ card điểm đến, ảnh `card-img-top` cao 180px `object-fit: cover` |
+| [ex26](ex26/) | Form đăng ký CLB Lập trình Web (Bootstrap 6) | Card `club-card` header xanh, form `row g-5` + `md:col-6`, `select.form-control`, `.radio` / `.check`, JavaScript kiểm tra `checkValidity()` và hiện `.alert.theme-success` |
 
 ## Cấu trúc thư mục
 
@@ -158,6 +159,11 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/           # 1-vinh-ha-long.jpg, 3-thac-ban-gioc.jpg, 4-fansipan.jpg
+├── ex26/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── js/script.js
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -177,7 +183,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex25/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex26/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -269,6 +275,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex25 – Trang du lịch với Navbar & Grid**
 
 ![Bài 25 – Trang du lịch CSE.TLU Travel](docs/screenshots/ex25.png)
+
+**ex26 – Form đăng ký Câu lạc bộ Lập trình Web**
+
+![Bài 26 – Form đăng ký Câu lạc bộ Lập trình Web](docs/screenshots/ex26.png)
 
 ## Tác giả
 
