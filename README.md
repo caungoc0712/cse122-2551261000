@@ -66,6 +66,7 @@ cse122-2551261000/
 │   └── images/DoubleRich.jpg
 ├── ex08/
 │   ├── index.html
+│   ├── README.md
 │   ├── css/style.css
 │   └── images/           # traucau.jpg, comtrua.jpg, ...
 ├── ex09/
