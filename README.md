@@ -31,6 +31,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex25](ex25/) | Trang du lịch CSE.TLU Travel với Navbar & Grid | Bootstrap 5.3: navbar `navbar-expand-lg navbar-dark bg-primary` có menu thu gọn, khối hero và lưới 12 cột `row g-4` + `col-md-4` cho 3 thẻ card điểm đến, ảnh `card-img-top` cao 180px `object-fit: cover` |
 | [ex26](ex26/) | Form đăng ký CLB Lập trình Web (Bootstrap 6) | Card `club-card` header xanh, form `row g-5` + `md:col-6`, `select.form-control`, `.radio` / `.check`, JavaScript kiểm tra `checkValidity()` và hiện `.alert.theme-success` |
 | [ex27](ex27/) | Danh lam thắng cảnh – Card, Dialog & Accordion (Bootstrap 6) | Lưới `sm:col-6 lg:col-4` 3 thẻ card, nút `data-bs-toggle="dialog"` mở `<dialog>` nhờ sự kiện `show.bs.dialog`, Accordion `<details name="ac">` chỉ mở một mục |
+| [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Carousel `carousel-overlay` 3 ảnh cao 360px kèm lớp phủ chú thích, điều khiển Trước / Tiếp và chỉ mục, Nav Pills `data-bs-toggle="tab"` chuyển 3 khung nội dung |
 
 ## Cấu trúc thư mục
 
@@ -170,6 +171,11 @@ cse122-2551261000/
 │   ├── README.md
 │   ├── css/style.css
 │   └── images/           # 2-son-doong.jpg, 5-mekong.jpg, 6-phong-nha.jpg
+├── ex28/
+│   ├── index.html
+│   ├── README.md
+│   ├── css/style.css
+│   └── images/           # 1-vinh-ha-long.jpg, 2-son-doong.jpg, 3-thac-ban-gioc.jpg
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -189,7 +195,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex27/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex28/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -289,6 +295,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex27 – Danh lam thắng cảnh – Card, Dialog & Accordion**
 
 ![Bài 27 – Danh lam thắng cảnh – Card, Dialog & Accordion](docs/screenshots/ex27.png)
+
+**ex28 – Trình chiếu ảnh Carousel & Tabs**
+
+![Bài 28 – Trình chiếu ảnh Carousel & Tabs](docs/screenshots/ex28.png)
 
 ## Tác giả
 
