@@ -33,6 +33,7 @@ Repo bài tập môn CSE122, mỗi bài là một thư mục `exNN/` gồm `inde
 | [ex27](ex27/) | Danh lam thắng cảnh – Card, Dialog & Accordion (Bootstrap 6) | Lưới `sm:col-6 lg:col-4` 3 thẻ card, nút `data-bs-toggle="dialog"` mở `<dialog>` nhờ sự kiện `show.bs.dialog`, Accordion `<details name="ac">` chỉ mở một mục |
 | [ex28](ex28/) | Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) | Carousel `carousel-overlay` 3 ảnh cao 360px kèm lớp phủ chú thích, điều khiển Trước / Tiếp và chỉ mục, Nav Pills `data-bs-toggle="tab"` chuyển 3 khung nội dung |
 | [ex29](ex29/) | Bảng kết quả học tập & Phân trang (Bootstrap 6) | Card chứa `table table-striped table-hover` với `thead data-bs-theme="dark"`, nhãn `badge theme-success` / `theme-warning`, phân trang 1–3 đổi trang bằng JavaScript |
+| [ex30](ex30/) | Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) | Sidebar 230px `bg-inverse` + `main.col`, 4 thẻ thống kê `md:col-3` có `.progress` cao 6px, danh sách `list-group` tiến độ theo chương kèm badge |
 
 ## Cấu trúc thư mục
 
@@ -182,6 +183,10 @@ cse122-2551261000/
 │   ├── index.html
 │   ├── README.md
 │   └── css/style.css
+├── ex30/
+│   ├── index.html
+│   ├── README.md
+│   └── css/style.css
 ├── docs/screenshots/     # ảnh chụp giao diện từng bài
 ├── package.json
 ├── README.md
@@ -201,7 +206,7 @@ Chạy server tĩnh tại thư mục gốc của repo:
 python -m http.server 8000
 ```
 
-Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex29/`.
+Sau đó mở `http://localhost:8000/ex01/` … `http://localhost:8000/ex30/`.
 Có thể dùng `npm start` (script tương đương `python -m http.server 8000`).
 
 ## Ảnh demo
@@ -309,6 +314,10 @@ Có thể dùng `npm start` (script tương đương `python -m http.server 8000
 **ex29 – Bảng kết quả học tập & Phân trang**
 
 ![Bài 29 – Bảng kết quả học tập & Phân trang](docs/screenshots/ex29.png)
+
+**ex30 – Bảng điều khiển quản trị Admin Dashboard**
+
+![Bài 30 – Bảng điều khiển quản trị Admin Dashboard](docs/screenshots/ex30.png)
 
 ## Tác giả
 
